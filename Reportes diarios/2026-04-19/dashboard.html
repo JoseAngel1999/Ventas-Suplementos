@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0">
+  <title>Reporte de Ventas — 28/06/2024</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: "Segoe UI", Tahoma, sans-serif; background: #0f0f1a; color: #dde; }
+
+    /* Header */
+    header { background: linear-gradient(135deg,#1a1a2e,#16213e,#0f3460); padding: 28px 40px; border-bottom: 3px solid #e94560; }
+    header h1 { font-size: 1.8rem; color: #fff; }
+    header p  { color: #99a; margin-top: 4px; font-size: .9rem; }
+
+    /* Layout */
+    main { max-width: 1400px; margin: 0 auto; padding: 28px 20px; }
+
+    /* KPI cards */
+    .kpi-grid { display: grid; grid-template-columns: repeat(auto-fit,minmax(200px,1fr)); gap: 18px; margin-bottom: 28px; }
+    .kpi { background: linear-gradient(135deg,#1a1a2e,#16213e); border: 1px solid #2a2a4a; border-radius: 12px; padding: 22px; position: relative; overflow: hidden; }
+    .kpi::before { content:""; position:absolute; top:0; left:0; right:0; height:3px; background: linear-gradient(90deg,#e94560,#0f3460); }
+    .kpi-label { font-size: .75rem; color: #778; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+    .kpi-value { font-size: 1.9rem; font-weight: 700; color: #fff; }
+    .kpi-sub   { font-size: .8rem; color: #99a; margin-top: 4px; }
+    .kpi-change { font-size: .82rem; font-weight: 600; margin-top: 5px; }
+    .kpi-change.positive { color: #4ade80; }
+    .kpi-change.negative { color: #f87171; }
+
+    /* Charts */
+    .charts-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
+    .chart-card { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 12px; padding: 22px; }
+    .chart-card h3 { font-size: .82rem; color: #99a; text-transform: uppercase; letter-spacing: .5px; margin-bottom: 16px; }
+    .chart-wrap { position: relative; height: 270px; }
+
+    /* Summary */
+    .summary-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin-bottom: 28px; }
+    .summary { background: #1a1a2e; border: 1px solid #2a2a4a; border-radius: 12px; padding: 22px; }
+    .summary h3 { font-size: .95rem; font-weight: 600; margin-bottom: 14px; }
+    .summary.ok h3 { color: #4ade80; }
+    .summary.bad h3 { color: #f87171; }
+    .summary ul { list-style: none; }
+    .summary li { padding: 7px 0; border-bottom: 1px solid #2a2a4a; font-size: .88rem; }
+    .summary li:last-child { border-bottom: none; }
+    li.improvement { color: #86efac; }
+    li.regression  { color: #fca5a5; }
+
+    footer { text-align: center; padding: 18px; color: #445; font-size: .78rem; border-top: 1px solid #2a2a4a; }
+
+    @media(max-width:768px) { .charts-grid,.summary-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>&#128202; Dashboard de Ventas &mdash; 28/06/2024</h1>
+  <p>Generado el 19/04/2026 a las 21:37 &nbsp;·&nbsp; Ventas Suplementos</p>
+</header>
+
+<main>
+
+  <!-- KPIs -->
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="kpi-label">Total Ventas</div>
+      <div class="kpi-value">159.95&euro;</div>
+      <div class="kpi-sub">Anterior: 39.98&euro;</div>
+      <div class="kpi-change positive">▲ +119.97€</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Ticket Medio</div>
+      <div class="kpi-value">159.95&euro;</div>
+      <div class="kpi-sub">Anterior: 39.98&euro;</div>
+      <div class="kpi-change positive">▲ +119.97€</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Transacciones</div>
+      <div class="kpi-value">1</div>
+      <div class="kpi-sub">Anterior: 1</div>
+      <div class="kpi-change positive">▲ +0</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Producto Estrella</div>
+      <div class="kpi-value" style="font-size:1.15rem">Caseína</div>
+      <div class="kpi-sub">5 unidades</div>
+    </div>
+    <div class="kpi">
+      <div class="kpi-label">Clientes &Uacute;nicos</div>
+      <div class="kpi-value">1</div>
+      <div class="kpi-sub">Categor&iacute;a top: Proteína</div>
+    </div>
+  </div>
+
+  <!-- Charts -->
+  <div class="charts-grid">
+    <div class="chart-card">
+      <h3>Ventas por Producto (&euro;)</h3>
+      <div class="chart-wrap"><canvas id="cProducts"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <h3>Ventas por Categor&iacute;a (&euro;)</h3>
+      <div class="chart-wrap"><canvas id="cCategories"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <h3>M&eacute;todos de Pago</h3>
+      <div class="chart-wrap"><canvas id="cPayment"></canvas></div>
+    </div>
+    <div class="chart-card">
+      <h3>Comparativa con D&iacute;a Anterior</h3>
+      <div class="chart-wrap"><canvas id="cComparison"></canvas></div>
+    </div>
+  </div>
+
+  <!-- Executive Summary -->
+  <div class="summary-grid">
+    <div class="summary ok">
+      <h3>&#10003; Lo que ha mejorado</h3>
+      <ul><li class="improvement">Ventas totales: +119.97€  (+300.1%)</li>
+<li class="improvement">Ticket medio: +119.97€  (+300.1%)</li></ul>
+    </div>
+    <div class="summary bad">
+      <h3>&#9888; Lo que ha empeorado</h3>
+      <ul><li>—</li></ul>
+    </div>
+  </div>
+
+</main>
+
+<footer>Ventas Suplementos &nbsp;·&nbsp; Reporte Diario Automatizado &nbsp;·&nbsp; 2026</footer>
+
+<script>
+(function () {
+  const DARK = { color: "#99a" };
+  const GRID = { color: "#2a2a4a" };
+  const axisOpts = {
+    ticks: DARK,
+    grid:  GRID
+  };
+  const legendOpts = { labels: DARK };
+
+  // Bar: products
+  new Chart(document.getElementById("cProducts"), {
+    type: "bar",
+    data: {
+      labels: ["Case\u00edna"],
+      datasets: [{ label: "€", data: [159.95], backgroundColor: "#e94560", borderRadius: 5 }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: legendOpts },
+      scales: { x: axisOpts, y: axisOpts }
+    }
+  });
+
+  // Doughnut: categories
+  new Chart(document.getElementById("cCategories"), {
+    type: "doughnut",
+    data: {
+      labels: ["Prote\u00edna"],
+      datasets: [{ data: [159.95], backgroundColor: ["#e94560", "#0f3460", "#533483", "#4ade80", "#f59e0b", "#06b6d4", "#ec4899", "#8b5cf6", "#f97316"] }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: legendOpts }
+    }
+  });
+
+  // Pie: payment methods
+  new Chart(document.getElementById("cPayment"), {
+    type: "pie",
+    data: {
+      labels: ["PayPal"],
+      datasets: [{ data: [1], backgroundColor: ["#e94560","#0f3460","#533483"] }]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: legendOpts }
+    }
+  });
+
+  // Grouped bar: comparison
+  new Chart(document.getElementById("cComparison"), {
+    type: "bar",
+    data: {
+      labels: ["Ventas (€)", "Ticket Medio (€)", "Transacciones"],
+      datasets: [
+        { label: "Día anterior", data: [39.98, 39.98, 1], backgroundColor: "#0f3460", borderRadius: 5 },
+        { label: "Hoy",          data: [159.95, 159.95, 1], backgroundColor: "#e94560", borderRadius: 5 }
+      ]
+    },
+    options: {
+      responsive: true, maintainAspectRatio: false,
+      plugins: { legend: legendOpts },
+      scales: { x: axisOpts, y: axisOpts }
+    }
+  });
+})();
+</script>
+</body>
+</html>
