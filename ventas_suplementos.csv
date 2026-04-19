@@ -1,0 +1,101 @@
+ID Venta,Fecha,Cliente,Producto,Categoría,Cantidad,Precio Unitario (€),Total (€),Método de Pago
+V-1000,06/05/2024,cliente_23,Creatina Monohidratada,Creatina,1,19.99,19.99,Tarjeta de crédito
+V-1001,28/06/2024,cliente_27,Caseína,Proteína,5,31.99,159.95,PayPal
+V-1002,01/02/2024,cliente_14,Multivitamínico,Vitaminas,1,14.99,14.99,PayPal
+V-1003,23/01/2024,cliente_7,Caseína,Proteína,4,31.99,127.96,Tarjeta de crédito
+V-1004,04/01/2024,cliente_16,Caseína,Proteína,5,31.99,159.95,Transferencia bancaria
+V-1005,13/05/2024,cliente_23,Glutamina,Recuperación,5,21.99,109.95,PayPal
+V-1006,06/05/2024,cliente_9,Caseína,Proteína,2,31.99,63.98,PayPal
+V-1007,04/01/2024,cliente_16,Caseína,Proteína,3,31.99,95.97,Transferencia bancaria
+V-1008,21/03/2024,cliente_14,Glutamina,Recuperación,4,21.99,87.96,PayPal
+V-1009,21/02/2024,cliente_5,Multivitamínico,Vitaminas,4,14.99,59.96,Tarjeta de crédito
+V-1010,08/03/2024,cliente_20,Glutamina,Recuperación,4,21.99,87.96,Tarjeta de crédito
+V-1011,14/05/2024,cliente_3,BCAA,Aminoácidos,4,24.99,99.96,Tarjeta de crédito
+V-1012,06/06/2024,cliente_1,Proteína Whey,Proteína,3,29.99,89.97,Transferencia bancaria
+V-1013,24/02/2024,cliente_18,Creatina Monohidratada,Creatina,3,19.99,59.97,PayPal
+V-1014,05/05/2024,cliente_12,Creatina Monohidratada,Creatina,2,19.99,39.98,PayPal
+V-1015,06/01/2024,cliente_13,Óxido Nítrico,Vasodilatador,2,39.99,79.98,Tarjeta de crédito
+V-1016,06/01/2024,cliente_23,Caseína,Proteína,4,31.99,127.96,Tarjeta de crédito
+V-1017,01/02/2024,cliente_10,Óxido Nítrico,Vasodilatador,3,39.99,119.97,Tarjeta de crédito
+V-1018,05/05/2024,cliente_10,Caseína,Proteína,2,31.99,63.98,PayPal
+V-1019,03/03/2024,cliente_29,Multivitamínico,Vitaminas,1,14.99,14.99,Tarjeta de crédito
+V-1020,03/04/2024,cliente_21,Proteína Whey,Proteína,4,29.99,119.96,Transferencia bancaria
+V-1021,09/06/2024,cliente_27,Multivitamínico,Vitaminas,4,14.99,59.96,PayPal
+V-1022,05/03/2024,cliente_23,Barritas Energéticas,Snacks,1,9.99,9.99,Transferencia bancaria
+V-1023,13/02/2024,cliente_24,Creatina Monohidratada,Creatina,1,19.99,19.99,Transferencia bancaria
+V-1024,19/04/2024,cliente_20,Omega 3,Salud General,5,12.99,64.95,Tarjeta de crédito
+V-1025,10/03/2024,cliente_26,Pre Entreno,Energizante,3,34.99,104.97,Transferencia bancaria
+V-1026,18/06/2024,cliente_3,Óxido Nítrico,Vasodilatador,4,39.99,159.96,PayPal
+V-1027,15/04/2024,cliente_28,Glutamina,Recuperación,5,21.99,109.95,Tarjeta de crédito
+V-1028,22/02/2024,cliente_4,Pre Entreno,Energizante,1,34.99,34.99,Transferencia bancaria
+V-1029,23/03/2024,cliente_16,Pre Entreno,Energizante,1,34.99,34.99,Tarjeta de crédito
+V-1030,03/04/2024,cliente_27,Barritas Energéticas,Snacks,5,9.99,49.95,Tarjeta de crédito
+V-1031,16/03/2024,cliente_18,Óxido Nítrico,Vasodilatador,4,39.99,159.96,Transferencia bancaria
+V-1032,31/03/2024,cliente_19,Óxido Nítrico,Vasodilatador,4,39.99,159.96,Tarjeta de crédito
+V-1033,16/04/2024,cliente_2,Pre Entreno,Energizante,2,34.99,69.98,Tarjeta de crédito
+V-1034,20/01/2024,cliente_13,BCAA,Aminoácidos,4,24.99,99.96,PayPal
+V-1035,15/04/2024,cliente_14,Glutamina,Recuperación,2,21.99,43.98,Transferencia bancaria
+V-1036,01/01/2024,cliente_4,Glutamina,Recuperación,1,21.99,21.99,PayPal
+V-1037,22/03/2024,cliente_7,Omega 3,Salud General,1,12.99,12.99,PayPal
+V-1038,21/06/2024,cliente_8,Creatina Monohidratada,Creatina,3,19.99,59.97,Transferencia bancaria
+V-1039,01/01/2024,cliente_10,BCAA,Aminoácidos,3,24.99,74.97,Tarjeta de crédito
+V-1040,28/02/2024,cliente_14,BCAA,Aminoácidos,2,24.99,49.98,Transferencia bancaria
+V-1041,06/06/2024,cliente_2,Omega 3,Salud General,1,12.99,12.99,Transferencia bancaria
+V-1042,20/01/2024,cliente_7,Omega 3,Salud General,2,12.99,25.98,Transferencia bancaria
+V-1043,13/04/2024,cliente_25,Omega 3,Salud General,5,12.99,64.95,Transferencia bancaria
+V-1044,25/06/2024,cliente_21,Pre Entreno,Energizante,5,34.99,174.95,PayPal
+V-1045,14/02/2024,cliente_26,Creatina Monohidratada,Creatina,3,19.99,59.97,PayPal
+V-1046,18/04/2024,cliente_17,Proteína Whey,Proteína,3,29.99,89.97,Transferencia bancaria
+V-1047,11/02/2024,cliente_14,Omega 3,Salud General,4,12.99,51.96,PayPal
+V-1048,27/03/2024,cliente_24,Caseína,Proteína,2,31.99,63.98,Transferencia bancaria
+V-1049,15/05/2024,cliente_9,Multivitamínico,Vitaminas,4,14.99,59.96,Tarjeta de crédito
+V-1050,18/06/2024,cliente_7,Glutamina,Recuperación,5,21.99,109.95,Tarjeta de crédito
+V-1051,22/05/2024,cliente_25,Caseína,Proteína,3,31.99,95.97,PayPal
+V-1052,27/02/2024,cliente_30,Proteína Whey,Proteína,2,29.99,59.98,Tarjeta de crédito
+V-1053,22/02/2024,cliente_2,Caseína,Proteína,2,31.99,63.98,Tarjeta de crédito
+V-1054,16/02/2024,cliente_21,Multivitamínico,Vitaminas,1,14.99,14.99,Tarjeta de crédito
+V-1055,22/02/2024,cliente_26,BCAA,Aminoácidos,2,24.99,49.98,Transferencia bancaria
+V-1056,17/05/2024,cliente_17,Caseína,Proteína,3,31.99,95.97,Transferencia bancaria
+V-1057,10/06/2024,cliente_24,Óxido Nítrico,Vasodilatador,2,39.99,79.98,Transferencia bancaria
+V-1058,30/04/2024,cliente_6,Glutamina,Recuperación,2,21.99,43.98,Tarjeta de crédito
+V-1059,07/02/2024,cliente_24,Barritas Energéticas,Snacks,1,9.99,9.99,PayPal
+V-1060,04/03/2024,cliente_7,Barritas Energéticas,Snacks,2,9.99,19.98,Tarjeta de crédito
+V-1061,04/03/2024,cliente_29,BCAA,Aminoácidos,4,24.99,99.96,PayPal
+V-1062,09/05/2024,cliente_8,Multivitamínico,Vitaminas,5,14.99,74.95,Transferencia bancaria
+V-1063,25/05/2024,cliente_9,Multivitamínico,Vitaminas,5,14.99,74.95,Tarjeta de crédito
+V-1064,15/06/2024,cliente_13,Barritas Energéticas,Snacks,1,9.99,9.99,PayPal
+V-1065,22/01/2024,cliente_28,Barritas Energéticas,Snacks,2,9.99,19.98,Transferencia bancaria
+V-1066,24/06/2024,cliente_20,Glutamina,Recuperación,5,21.99,109.95,PayPal
+V-1067,09/03/2024,cliente_23,Pre Entreno,Energizante,3,34.99,104.97,PayPal
+V-1068,11/06/2024,cliente_15,Creatina Monohidratada,Creatina,1,19.99,19.99,Tarjeta de crédito
+V-1069,14/03/2024,cliente_27,Caseína,Proteína,1,31.99,31.99,Tarjeta de crédito
+V-1070,10/06/2024,cliente_20,Creatina Monohidratada,Creatina,5,19.99,99.95,Transferencia bancaria
+V-1071,27/06/2024,cliente_24,Creatina Monohidratada,Creatina,2,19.99,39.98,Transferencia bancaria
+V-1072,19/02/2024,cliente_27,Glutamina,Recuperación,3,21.99,65.97,PayPal
+V-1073,03/03/2024,cliente_24,Creatina Monohidratada,Creatina,4,19.99,79.96,Tarjeta de crédito
+V-1074,06/01/2024,cliente_12,Glutamina,Recuperación,2,21.99,43.98,PayPal
+V-1075,21/03/2024,cliente_5,Omega 3,Salud General,4,12.99,51.96,PayPal
+V-1076,25/01/2024,cliente_20,Barritas Energéticas,Snacks,2,9.99,19.98,PayPal
+V-1077,25/02/2024,cliente_17,Barritas Energéticas,Snacks,3,9.99,29.97,Transferencia bancaria
+V-1078,09/03/2024,cliente_12,Barritas Energéticas,Snacks,2,9.99,19.98,Transferencia bancaria
+V-1079,29/04/2024,cliente_9,Proteína Whey,Proteína,1,29.99,29.99,Tarjeta de crédito
+V-1080,11/03/2024,cliente_24,Óxido Nítrico,Vasodilatador,2,39.99,79.98,PayPal
+V-1081,20/06/2024,cliente_3,Omega 3,Salud General,5,12.99,64.95,Tarjeta de crédito
+V-1082,18/01/2024,cliente_27,Óxido Nítrico,Vasodilatador,4,39.99,159.96,Tarjeta de crédito
+V-1083,18/05/2024,cliente_23,Multivitamínico,Vitaminas,5,14.99,74.95,Tarjeta de crédito
+V-1084,07/04/2024,cliente_13,Óxido Nítrico,Vasodilatador,3,39.99,119.97,Transferencia bancaria
+V-1085,22/06/2024,cliente_6,Multivitamínico,Vitaminas,4,14.99,59.96,Transferencia bancaria
+V-1086,26/01/2024,cliente_15,Proteína Whey,Proteína,5,29.99,149.95,PayPal
+V-1087,10/01/2024,cliente_18,Creatina Monohidratada,Creatina,4,19.99,79.96,Transferencia bancaria
+V-1088,03/01/2024,cliente_13,Barritas Energéticas,Snacks,4,9.99,39.96,Tarjeta de crédito
+V-1089,03/01/2024,cliente_4,Caseína,Proteína,1,31.99,31.99,Transferencia bancaria
+V-1090,11/06/2024,cliente_29,Multivitamínico,Vitaminas,5,14.99,74.95,Tarjeta de crédito
+V-1091,03/05/2024,cliente_24,Barritas Energéticas,Snacks,5,9.99,49.95,PayPal
+V-1092,24/04/2024,cliente_6,Caseína,Proteína,2,31.99,63.98,Tarjeta de crédito
+V-1093,12/06/2024,cliente_24,Caseína,Proteína,1,31.99,31.99,PayPal
+V-1094,10/06/2024,cliente_11,Creatina Monohidratada,Creatina,5,19.99,99.95,PayPal
+V-1095,08/03/2024,cliente_9,Barritas Energéticas,Snacks,2,9.99,19.98,PayPal
+V-1096,20/06/2024,cliente_18,Multivitamínico,Vitaminas,5,14.99,74.95,Tarjeta de crédito
+V-1097,12/01/2024,cliente_27,BCAA,Aminoácidos,2,24.99,49.98,PayPal
+V-1098,15/02/2024,cliente_16,Pre Entreno,Energizante,3,34.99,104.97,PayPal
+V-1099,07/01/2024,cliente_24,BCAA,Aminoácidos,4,24.99,99.96,Transferencia bancaria
